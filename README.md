@@ -6,7 +6,7 @@ builder and career counseling. Built for students and the teams who hire them.
 
 ## Live demo
 
-> **Live link: _to be added after deployment_** — explore instantly, no sign-up
+> **Live link: https://intern-insight-htzr.onrender.com** — explore instantly, no sign-up
 > needed (one-click demo intern / employer / admin), or register a real account.
 > Render free tier: first load after idle can take ~30–60 seconds while the
 > service wakes; demo data resets on redeploy.
