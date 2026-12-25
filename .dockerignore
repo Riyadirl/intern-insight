@@ -1,0 +1,5 @@
+.git
+data/*.sqlite
+data/*.sqlite-*
+COMPLETION-REPORT.md
+README.md

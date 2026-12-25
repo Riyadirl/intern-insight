@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: intern-insight
+    runtime: docker
+    plan: free
+    branch: main
+    healthCheckPath: /health.php
+    envVars:
+      - key: DEMO_MODE
+        value: "true"
